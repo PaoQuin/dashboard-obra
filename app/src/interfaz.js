@@ -67,7 +67,7 @@ export function actualizarResumen(elementos, fecha) {
   actualizarLista(elementos, fecha);
 }
 
-  // --- Lista de avance por ítem ---
+// Lista de avance por ítem
 // Avance de un ítem en una fecha: 0 si no empezó, 1 si terminó, y entre medio según los días.
 const DIA = 86_400_000;
 function avanceDe(e, fecha) {
@@ -95,7 +95,7 @@ export function actualizarLista(elementos, fecha) {
   }
 }
 
-// --- Ver solo una parte ---
+// Ver solo una parte
 // Marca los demás ítems como "atenuados" y le pide al slider que redibuje.
 // Tocar el mismo ítem otra vez vuelve todo a la normalidad.
 export function verSoloItem(item, elementos) {
